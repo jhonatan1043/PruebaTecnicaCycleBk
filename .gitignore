@@ -1,0 +1,74 @@
+# Archivos de usuario de Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Carpeta de configuración de VS
+.vs/
+
+# Archivos de build
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Archivos generados por Razor
+*.g.cs
+*.g.cshtml.cs
+*.g.i.cs
+
+# Archivos temporales
+*_i.c
+*_p.c
+*_h.h
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vssscc
+*.pidb
+*.svclog
+*.scc
+
+# Paquetes NuGet (los restauras con dotnet restore)
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Archivos de publicación
+publish/
+out/
+
+# Configuración de usuario en .NET
+*.dotnet.user.json
+
+# Archivos de Rider/JetBrains (opcional)
+.idea/
+*.sln.iml
+
+# Archivos de test y coverage
+TestResult*/
+Coverage*/
+*.coverage
+*.coveragexml
+
+# Archivos de Azure
+*.azurePubxml
+*.pubxml
+*.publishsettings
+
+# Archivos generados por Visual Studio
+Generated\ Files/
+
+# Archivos de configuración locales
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Archivos de sistema
+[Tt]humbs.db
+[Dd]esktop.ini
+*.DS_Store
